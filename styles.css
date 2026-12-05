@@ -324,3 +324,42 @@ footer {
         flex-direction: column;
     }
 }
+
+/* Actividad 2.5: interfaz interactiva */
+.version-link {
+    color: var(--cyan);
+    font-size: 13px;
+    text-decoration: none;
+    border: 1px solid #285278;
+    border-radius: 6px;
+    padding: 7px 10px;
+}
+.version-link:hover { color: white; border-color: var(--cyan); }
+.game-mode .canvas-container {
+    background: radial-gradient(ellipse at 50% 0%, #24204c 0%, transparent 65%),
+        linear-gradient(160deg, #10152d, #091326 55%, #231332);
+}
+.game-mode canvas { cursor: crosshair; }
+.game-score {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    pointer-events: none;
+    padding: 8px 13px;
+    border: 1px solid #00f5ff70;
+    border-radius: 8px;
+    background: #081526e8;
+    color: var(--text);
+    font: 11px 'Orbitron', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 0 15px #00f5ff20;
+}
+.game-score strong { font-size: 23px; color: var(--cyan); }
+#speedLevel[data-level="media"] { color: #ffca69; }
+#speedLevel[data-level="alta"] { color: #ff73b7; }
+@media (max-width: 550px) {
+    .panel-header { flex-wrap: wrap; }
+    .game-score { font-size: 9px; padding: 5px 8px; }
+}

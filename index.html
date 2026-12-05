@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Collision Lab | Simulador 2D</title>
+    <title>Collision Lab | Interactividad 2D</title>
 
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="game-mode">
 
     <div class="app-container">
 
@@ -18,7 +18,7 @@
                 <span class="brand-icon">◈</span>
                 <div>
                     <h1>COLLISION <span>LAB</span></h1>
-                    <p>PHYSICS ENGINE // 2D SIMULATION</p>
+                    <p>PHYSICS ENGINE // INTERNORMAL 2D</p>
                 </div>
             </div>
 
@@ -33,18 +33,20 @@
             <section class="simulation-panel">
                 <div class="panel-header">
                     <div>
-                        <h2>SIMULATION ARENA</h2>
-                        <p>Detección de colisiones en tiempo real</p>
+                        <h2>CRYSTAL ARENA</h2>
+                        <p>Haz clic izquierdo sobre los cristales para eliminarlos.</p>
                     </div>
 
+                    <a class="version-link" href="colision.html">Ver actividad 2.4</a>
                     <span class="live-badge">● LIVE</span>
                 </div>
 
                 <div class="canvas-container">
-                    <canvas id="canvas"></canvas>
+                    <canvas id="canvas" aria-label="Área de juego con cristales en caída"></canvas>
+                    <div class="game-score">ELIMINADOS <strong id="scoreHud">0</strong></div>
 
                     <div class="canvas-label">
-                        COLLISION ENGINE V3.0
+                        INTERNORMAL ENGINE // 2.5
                     </div>
                 </div>
 
@@ -62,23 +64,23 @@
             <aside class="sidebar">
 
                 <div class="stat-card">
-                    <p>CÍRCULOS ACTIVOS</p>
-                    <h2 id="circleCount">20</h2>
+                    <p>OBJETOS ACTIVOS</p>
+                    <h2 id="objectCount">25</h2>
                     <span>Objetos en simulación</span>
                 </div>
 
                 <div class="stat-card">
-                    <p>COLISIONES DETECTADAS</p>
-                    <h2 id="collisionCount">0</h2>
-                    <span>Impactos registrados</span>
+                    <p>OBJETOS ELIMINADOS</p>
+                    <h2 id="scoreCount">0</h2>
+                    <span>Cristales capturados</span>
                 </div>
 
                 <div class="stat-card">
-                    <p>ESTADO DEL SISTEMA</p>
-                    <h2 class="online" id="systemState">
-                        ACTIVE
+                    <p>NIVEL DE VELOCIDAD</p>
+                    <h2 class="online" id="speedLevel">
+                        NORMAL
                     </h2>
-                    <span>Motor de simulación</span>
+                    <span>Media: 11 · Alta: 21</span>
                 </div>
 
                 <div class="info-card">
@@ -86,22 +88,22 @@
 
                     <div class="info-row">
                         <span>Objetos</span>
-                        <strong>20</strong>
+                        <strong>25</strong>
                     </div>
 
                     <div class="info-row">
                         <span>Velocidad inicial</span>
-                        <strong>1 - 5</strong>
+                        <strong id="speedFactor">1.0×</strong>
                     </div>
 
                     <div class="info-row">
-                        <span>Detección</span>
-                        <strong>2D</strong>
+                        <span>Interacción</span>
+                        <strong>CLIC</strong>
                     </div>
 
                     <div class="info-row">
                         <span>Rebotes</span>
-                        <strong>ON</strong>
+                        <strong>GRAVEDAD</strong>
                     </div>
                 </div>
 
